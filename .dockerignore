@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+.env
+*.db
+*.sqlite
+.git
+.gitignore
+README.md
+ARCHITECTURE.md
+postman_collection.json
+docker-compose.yml
+Dockerfile.*
